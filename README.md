@@ -69,7 +69,7 @@ An interactive dashboard with KPI cards, subscription split, revenue and sales b
 
 ## Dashboard Preview
 
-![Dashboard](dashboard.png)
+![Dashboard]https://github.com/mdkaifsayed12-cloud/Customer-Behavior-analysis/blob/main/Customer_Behavir_Dashboard.pbix
 
 ## How to Run
 
